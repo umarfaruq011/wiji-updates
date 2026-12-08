@@ -1,6 +1,6 @@
 {
-  "versionCode": 118,
-  "versionName": "2.2.1",
-  "downloadUrl": "https://github.com/umarfaruq011/wiji-updates/releases/download/v2.2.1/app-debug.apk",
-  "changelog": "Speed Limit badge (manual + online + estimated), Set/Edit limit from Navigation screen, Map pinch zoom, Map bearing fix (no flip on stop)."
+  "versionCode": 119,
+  "versionName": "2.3.0",
+  "downloadUrl": "https://github.com/umarfaruq011/wiji-updates/releases/download/v2.3.0/app-debug.apk",
+  "changelog": "MapLibre 5 Styles, Area Draw (Polygon), Continuous Beep Alert, Room DB Offline Cache, Real WiFi Status, UI Fixes."
 }
