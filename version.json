@@ -1,6 +1,6 @@
 {
-  "versionCode": 120,
-  "versionName": "2.4.0",
-  "downloadUrl": "https://github.com/umarfaruq011/wiji-updates/releases/download/v2.4.0/app-debug.apk",
-  "changelog": "MapLibre 3D Map, Full-screen UI, Tap-to-Jump, Blue Dot Location, Offline Speed Limit Cache, Area Draw (Polygon), Continuous Over-speed Beep."
+  "versionCode": 121,
+  "versionName": "2.5.0",
+  "downloadUrl": "https://github.com/umarfaruq011/wiji-updates/releases/download/v2.5.0/app-debug.apk",
+  "changelog": "Engine Oil Advanced Tracker (Ring Gauge, AI Advisor, Driving Conditions, GPS Auto-Tracking, History), Documents & Expiry Manager + Parking Memory (replaces Notifications), Room DB Speed Limits, MapLibre 3D, Over-speed Beep."
 }
